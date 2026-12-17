@@ -1,0 +1,20 @@
+﻿File,Slide,Kết quả chính,Số dòng đối chiếu,Khớp slide
+code/01_linreg.py,22,"Hệ số [0,88; −0,27], R² = 0,897, RMSE = 0,71",3,✓
+code/02_gradient_descent.py,21,"MSE 30,053 → 0,652; w = 0,873, b = 0,915",5,✓
+code/03_logistic.py,25,"Accuracy 0,867; P(đậu | 4 giờ) = 0,492",6,✓
+code/04_knn_scratch.py,28,"Accuracy (k = 5) = 0,978",1,✓
+code/05_tree.py,31–32,"Accuracy 0,933 và cây/luật như slide",5,✓
+code/06_kmeans_scratch.py,35,"8 vòng lặp; tâm (29; 73,5), (60,3; 49), (88,3; 24,9); cụm 50/60/40",5,✓
+code/07_qlearning.py,39,"Chính sách né bẫy X, tới đích G",4,✓
+code/08_perceptron.py,47,"AND = OR = 1,00; XOR = 0,50",3,✓
+code/09_forward_backward.py,55,"p = 0,542; L = 0,21; dL/dW2 = [−0,147; −0,152]",3,✓
+code/10_mlp_scratch.py,58,"loss 0,2749 → 0,0006; dự đoán [0,02; 0,98; 0,98; 0,03]",7,✓
+code/11_moons.py,63,"test: Logistic 0,908 · k-NN 0,950 · Cây 0,908 · MLP 0,942",4,✓
+code/12_digits.py,66,"1797 mẫu, 64 đặc trưng; train 1,0, test 0,976",3,✓
+code/13_conv.py,69,Ảnh 8×8 → bản đồ đặc trưng 6×6 như slide,3,✓
+code/14_regularization.py,73,"test: 0,850 / 0,858 / 0,800",3,✓
+code_bo_sung/slide10_he_chuyen_gia.py,10,Suy ra nghi_cum rồi nen_nghi_ngoi,2,✓
+code_bo_sung/slide45_mot_noron.py,45,"z = 0,9; ReLU = 0,9; sigmoid = 0,711",1,✓
+code_bo_sung/slide62_mlp_iris.py,62,"MLP accuracy 0,956",1,✓
+code_bo_sung/slide79_kiem_tra_cheo.py,79,"Cây 0,960 · k-NN 0,960 · MLP 0,967",3,✓
+code_bo_sung/slide81_danh_gia.py,81–82,"Accuracy 0,956 (43/45); 2 virginica → versicolor",2,✓
